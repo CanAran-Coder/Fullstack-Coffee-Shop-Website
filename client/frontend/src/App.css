@@ -1,0 +1,239 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box!important;
+    font-family: "Google Sans Code"!important;
+
+}
+
+:root{
+    --text-color:black
+}
+
+.brandName{
+    color: var(--text-color);
+}
+
+.appBarNavLinks{
+    color: var(--text-color);
+    text-decoration: none;
+    transition: transform ease-in-out 0.3s;
+}
+
+.appBarNavLinks:hover{
+    transform: scale(1.1);
+}
+
+.active{
+    text-decoration: underline;
+}
+
+
+.productCard{
+
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.productName{
+    text-align: center;
+    font-weight: bold!important;
+}
+
+.productCardMedia{
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    object-position: center;
+
+}
+
+.productCardContent{
+    text-align: center;
+    flex: 1;
+}
+
+
+.whyWeItemContent{
+    line-height: 1.6;
+    
+}
+
+.aboutUsItemImage{
+    height: auto;
+    width: 2rem;
+}
+
+.loginPage{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.loginPageForm{
+    border-style: solid;
+    border-radius: 1rem;
+    padding: 12rem;
+}
+
+.MuiButtons:hover{
+    background-color: black;
+    color: white;
+}
+
+
+
+.error{
+    color: red!important;
+    font-size: 0.9rem;
+}
+
+
+.adminSubmitButton:hover{
+    background-color: black;
+    color: white;
+
+
+}
+
+.adminLoginInput{
+    border-style: solid;
+    border-color: black;
+    border-radius: 0.3rem;
+}
+
+.adminForm{
+    border-style: solid;
+    border-color: black;
+    padding: 10rem;
+    border-radius: 0.4rem;
+}
+
+.adminLoginIcon{
+    margin-right: 0.2rem;
+}
+
+
+.sideBarHeader{
+    color: white;
+    width: 100%;
+}
+
+.sideBarContainer{
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+    background-color: black;
+    width: 15vw;
+    height: 100vh;
+}
+
+.sideBarButton{
+    background-color: white;
+    color: black;
+    width: 95%;
+    border-style: none;
+    margin-bottom: 1rem;
+    border-style: solid;
+    border-color: white;
+    border-radius: 0.3rem;
+    text-decoration: none;
+}
+.sideBarLabel h4{
+    width: 100%;
+    text-align: center;
+    font-size: 1.2rem;
+
+}
+
+.sideBarButton:hover{
+    background-color: black;
+    color: white;
+    transition: all 0.2s ease-in-out;
+}
+
+
+#Dashboard{
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    height: 100vh;
+}
+
+#DashboardContent{
+    flex:1
+}
+
+
+.productCrudButtons:hover{
+    background-color: black;
+    color: white;
+    transition: all 0.2s ease-in-out;
+}
+
+
+.mainMenuProduct{
+    height: 100%;
+}
+
+.mainMenuHeader{
+    border-style: solid;
+    border-width: 0.5rem;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+.aboutUsTextHeader{
+    text-align: center;
+    border-style: solid;
+    border-width: 0.5rem;
+    border-radius: 0.8rem;
+}
+
+.aboutUsTextContent{
+    line-height: 1.7;
+    border-radius: 0.8rem;
+
+}
+.aboutUsTextButton{
+    border-radius: 0.8rem;
+    height: 10%;
+    background-color: black;
+    color: white;
+    transition: all 0.4s ease-in-out;
+}
+
+.aboutUsTextButton:hover{
+    color: black;
+    background-color: white;
+}
+
+
+.cartItemImage{
+    aspect-ratio: 1/1;
+    width: 100%;
+}
+
+.cartNavbarButton{
+    width: 100%;
+    height: 3rem;
+
+background-color: black;
+color: white;
+}
+
+
+
+
+/* Küçük laptop */
+@media (max-width: 992px){
+    .cartNavbarButton{
+        height: 4rem;
+    }
+}
+
+.cartItemName{
+    background-color: black;
+    color: white;
+    margin: 0;
+}
